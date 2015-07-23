@@ -1,1 +1,1 @@
-Welcome to the linux-tunning-config wiki!
+1. [用fpm打deb包，以tengine为例。](https://github.com/higkoo/linux-tunning-config/wiki/use-fpm-make-tengine.deb)

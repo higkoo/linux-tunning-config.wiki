@@ -84,8 +84,9 @@
 > 
 >     make -j24
 >     make install DESTDIR=~/deb-root/tengine-2.1.0
-> 
->     # dpkg -X tengine-common_1.0.0-1_amd64.deb ~/deb-root/tengine-2.1.0/
+
+dpkg -X [tengine-common_1.0.0-1_amd64.deb](https://github.com/higkoo/linux-tunning-config/blob/master/debian/DEBS/tengine-common_1.0.0-1_amd64.deb?raw=true) ~/deb-root/tengine-2.1.0/
+
 >     fpm -f -s dir -t deb -n tengine --epoch 2 -v 2.1.0 --iteration 3 -C ~/deb-root/tengine-2.1.0 -p ~/deb-file \
 >     -d 'libc6 >= 2.14' -d 'libexpat1 >= 2.0.1' -d 'libgd3 >= 2.1.0~alpha~' -d 'libgeoip1' \
 >     -d 'libpam0g >= 0.99.7.1' -d 'libpcre3 >= 8.35' -d 'libssl1.0.0 >= 1.0.1' -d 'libxml2 >= 2.7.4' \

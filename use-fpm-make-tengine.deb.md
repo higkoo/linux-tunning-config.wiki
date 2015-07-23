@@ -1,18 +1,18 @@
-一、 安装fpm
+一、 安装[fpm](https://github.com/jordansissel/fpm)
 
 >     apt-get -y install make ruby ruby-dev gcc # yum -y install make ruby ruby-devel gcc
 >     gem source -r https://rubygems.org/ # 放弃官方源，网络原因你懂的
 >     gem source -a http://mirrors.aliyun.com/rubygems/ # 改用国内阿里云源
 >     gem install fpm
 
-二、 初始化编译环境（笔者环境为 Debian 8.1 amd64）
+二、 初始化编译环境（笔者环境为 [debian](http://mirrors.aliyun.com/help/debian) 8.1 amd64）
 
 >     apt-get -y install libpcre3-dev libssl-dev libxml2-dev libxslt1-dev libgd-dev libgeoip-dev libluajit-5.1-dev libjemalloc-dev
 >     mkdir -pv ~/deb-{root,file}
 >     wget -O ~/deb-file/tengine-2.1.0.tar.gz http://tengine.taobao.org/download/tengine-2.1.0.tar.gz
 >     tar -C ~/deb-file -zxvf ~/deb-file/tengine-2.1.0.tar.gz
 
-三、 轻松打包
+三、 轻松打包 [tengine](http://tengine.taobao.org/)
 
 >     cd ~/deb-file/tengine-2.1.0
 > 

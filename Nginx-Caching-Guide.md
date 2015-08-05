@@ -150,7 +150,7 @@ proxy_cache_path命令中的参数及对应配置说明如下：
         ...
     }
 
-这个命令定义了哪种类型的请求需要向服务器请求而不是尝试首先在缓存中查找。有些时候又被称作在内存中“穿透”。在上面的例子中，`Nginx`会针对nocache cookie或者参数进行直接请求服务器，如： http://www.example.com/?nocache=true。`Nginx`依然可以为将那些没有避开缓存的请求缓存响应结果。
+这个命令定义了哪种类型的请求需要向服务器请求而不是尝试首先在缓存中查找。有些时候又被称作在内存中“穿透”。在上面的例子中，`Nginx`会针对nocache cookie或者参数进行直接请求服务器，如： `http://www.example.com/?nocache=true` 。`Nginx`依然可以为将那些没有避开缓存的请求缓存响应结果。
 
 ### NGINX 使用哪些缓存键？
 `Nginx`生成的键的默认格式是类似于下面的`Nginx`变量的`md5`哈希值: `$scheme$proxy_host$request_uri`，实际的算法有些复杂。
@@ -164,7 +164,7 @@ proxy_cache_path命令中的参数及对应配置说明如下：
         }
     }
 
-按照上面的配置， http://www.example.org/my_image.jpg的缓存键被计算为md5(“http://my_upstream:80/my_image.jpg”)。
+按照上面的配置， `http://www.example.org/my_image.jpg`的缓存键被计算为 md5("http://my_upstream:80/my_image.jpg")。
 
 注意，$proxy_host变量用于哈希之后的值而不是实际的主机名（www.example.com）。$proxy_host被定义为proxy_pass中指定的代理服务器的主机名和端口号。
 
